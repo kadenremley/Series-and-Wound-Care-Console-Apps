@@ -36,8 +36,8 @@ Technologies Used:
 - Console-Based UI
 
 Purpose:
-In conclusion, the reason behind developing this system was the desire to gain hands-on experience in software engineering and backend development by designing a working system that could store, validate, update and report data in a realistic manner.
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+The reason behind developing this system was the desire to gain hands-on experience in software engineering and backend development by designing a working system that could store, validate, update and report data in a realistic manner.
+===================================================================================================================================================================
 
 WOUND CARE APP:
 The Wound Care Patient Management System is an OOP-based health care management software that was created with the aim of imitating a real-life nursing service scenario. It was customized for ConsultUS Nursing Services and is aimed at managing the capture, maintenance, modification, and presentation of wound care patient information through a console-based interface.
